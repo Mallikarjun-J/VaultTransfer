@@ -1,0 +1,15 @@
+{
+  "file_id": "b441b9ab-d06",
+  "filename": "audit_kek_v6.json",
+  "owner": "alice",
+  "algorithm": "AES-256-GCM",
+  "plaintext_sha256": "aee74795f86aec0565151a7cce31e1b1898b09ed0940fe9296d56e7d5b90849b",
+  "file_nonce": "a/0n8qG8n8AeD2HJ",
+  "ciphertext": "r5Xgnw+OanbzBkAUHz5ppsPQ+xn/2+3Oak9TuGzJcpTKMwMtRA==",
+  "key_wrap": {
+    "kek_id": "kek_v6",
+    "wrap_nonce": "ot011Pkl2ByYLpIl",
+    "wrapped_dek": "yr/d0S8gzE/8WnLvE1Od7chIw7W+Cq7YKhqoCuCE+zZC3DH2iYahCkyjwIxrnYUy"
+  },
+  "created_at": "2026-12-10T17:47:40.336432+00:00"
+}

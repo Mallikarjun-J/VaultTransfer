@@ -1,0 +1,15 @@
+{
+  "file_id": "76cfd1c8-7b8",
+  "filename": "q4_payroll.csv",
+  "owner": "alice",
+  "algorithm": "AES-256-GCM",
+  "plaintext_sha256": "5c7b90ed61fa7a230f6058b539df5430e2d84a1b1d6c6ea77e65bb48a8a6c7f0",
+  "file_nonce": "OyLSSFtY5coHnSgU",
+  "ciphertext": "qLNVYyanD891g2CdH0lt9WcrBNZONowS5yHdLjHt0iiIe6rhHRJ0tA==",
+  "key_wrap": {
+    "kek_id": "kek_v3",
+    "wrap_nonce": "+jQwyguPDFpbg8o4",
+    "wrapped_dek": "moL6/ladtF9M1Ze0UEskwZQmYT4ZvpTtUomDOIYdDAF2YblaQB38t3U7VXml0lKh"
+  },
+  "created_at": "2026-12-10T17:45:49.434841+00:00"
+}
